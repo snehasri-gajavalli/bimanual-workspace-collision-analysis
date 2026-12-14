@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>bimanual_collision_cpp</name>
+  <version>0.1.0</version>
+  <description>MoveIt 2 (FCL) collision sweep over joint samples for the bimanual robot.</description>
+  <maintainer email="you@example.com">Maintainer</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>moveit_core</depend>
+  <depend>moveit_ros_planning</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
