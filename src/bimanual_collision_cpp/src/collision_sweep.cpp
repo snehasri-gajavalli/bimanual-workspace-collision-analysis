@@ -8,8 +8,7 @@
 //
 // Parameters: robot_description, robot_description_semantic, samples_csv, output_csv
 //
-// NOTE: written against the MoveIt 2 Humble/Jazzy API. Not compiled in the authoring
-// environment (no ROS installed there) -- build it with colcon before relying on it.
+// Built and run on ROS 2 Jazzy + MoveIt 2 (see docker/verify.sh). Not tested on Humble.
 
 #include <fstream>
 #include <memory>
